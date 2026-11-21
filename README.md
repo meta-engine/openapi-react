@@ -121,6 +121,12 @@ npx @metaengine/openapi-react orders-api.yaml ./src/api/orders --base-url-env VI
 
 ---
 
+## HTTP QUERY
+
+Declare a `query` operation in an [OpenAPI 3.2 specification](https://spec.openapis.org/oas/v3.2.0.html#path-item-object). The generated client sends HTTP `QUERY` with the request body when one is defined.
+
+With `--date-transformation`, the generated client converts scalar date arrays and date fields inside nested arrays to `Date` objects. Null entries are preserved.
+
 ## CLI Options
 
 | Option | Description | Default |
@@ -131,6 +137,7 @@ npx @metaengine/openapi-react orders-api.yaml ./src/api/orders --base-url-env VI
 | `--options-threshold <n>` | Parameter count for options object | `4` |
 | `--documentation` | Generate JSDoc comments | `false` |
 | `--tanstack-query` | Enable TanStack Query integration | `false` |
+| `--date-transformation` | Convert date strings in responses to `Date` objects | `false` |
 | `--strict-validation` | Enable strict OpenAPI validation | `false` |
 | `--verbose` | Enable verbose logging | `false` |
 | `--help, -h` | Show help message | - |
@@ -261,7 +268,7 @@ output/
 ## TanStack Query Integration
 
 When using `--tanstack-query`, the generator creates:
-- `useQuery` hooks for GET operations
+- `useQuery` hooks for GET and HTTP QUERY operations
 - `useMutation` hooks for POST/PUT/PATCH/DELETE operations
 - Properly typed query keys
 - Automatic cache invalidation
