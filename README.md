@@ -1,5 +1,19 @@
 # MetaEngine OpenAPI React
 
+<!-- metaengine:distribution -->
+[Package guide](https://www.metaengine.eu/packages/openapi-react) · [npm](https://www.npmjs.com/package/@metaengine/openapi-react) · [NuGet engine](https://www.nuget.org/packages/MetaEngine.TypeScript.OpenApi.React)
+
+## Pinned MetaEngine CLI
+
+For `openapi/react` on linux-arm64, linux-x64, osx-arm64, osx-x64, win-x64, install the MetaEngine CLI into your project. Commit the npm lockfile with the generator configuration.
+
+```sh
+npm install --save-dev --save-exact @metaengine/cli@0.1.1
+```
+
+Use the repository-local `./node_modules/.bin/metaengine` command.
+<!-- /metaengine:distribution -->
+
 [![npm version](https://img.shields.io/npm/v/@metaengine/openapi-react.svg)](https://www.npmjs.com/package/@metaengine/openapi-react)
 [![npm downloads](https://img.shields.io/npm/dm/@metaengine/openapi-react.svg)](https://www.npmjs.com/package/@metaengine/openapi-react)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
