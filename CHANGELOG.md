@@ -2,6 +2,10 @@
 
 All notable changes to `@metaengine/openapi-react` will be documented in this file.
 
+## [1.3.2] - 2026-12-01
+
+Maintenance release. Updated package publishing metadata. No changes to the CLI or generated output.
+
 ## [1.3.0] - 2026-11-21
 
 ### Features
