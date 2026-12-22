@@ -44,6 +44,12 @@ Perfect for API-first development with TanStack Query integration and native Fet
 
 ---
 
+## Upgrading to 2.0.0
+
+Read a nullable dictionary with `model.labels?.[key]`. Rebuild the hooks and their model imports together.
+
+[Release notes](CHANGELOG.md)
+
 ## Installation
 
 ```bash
